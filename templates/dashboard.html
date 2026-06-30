@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Prediction Dashboard</title>
+
+<link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>Prediction Dashboard</h1>
+
+<p>Live API Monitor</p>
+
+</header>
+
+<div class="cards">
+
+<div class="card">
+<h3>Current Period</h3>
+<h2 id="period">------</h2>
+</div>
+
+<div class="card">
+<h3>Current Number</h3>
+<h2 id="number">--</h2>
+</div>
+
+<div class="card">
+<h3>Prediction</h3>
+<h2 id="prediction">Waiting...</h2>
+</div>
+
+<div class="card">
+<h3>Status</h3>
+<h2 id="status">ONLINE</h2>
+</div>
+
+</div>
+
+<h2>History</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Period</th>
+<th>Number</th>
+
+</tr>
+
+</thead>
+
+<tbody id="history">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="/static/js/script.js"></script>
+
+</body>
+
+</html>
